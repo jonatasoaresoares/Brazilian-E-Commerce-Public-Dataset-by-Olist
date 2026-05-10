@@ -1,0 +1,74 @@
+Ola!
+
+	1° Relátorio E-Commerce - Comércio Brasil.
+Este projeto tem como objetivo realizar uma análise de dados de um e-commerce brasileiro,utilizando um conjunto de dados real da Olist. 
+A proposta envolve explorar, tratar e analisar os dados para identificar padrões de vendas, comportamento dos clientes, desempenho dos produtos e nível de satisfação. 
+Ao final, os resultados serão apresentados por meio de visualizações e insights que auxiliam na tomada de decisão.
+
+	2° Como foi obtido os dados iniciais
+
+Os Dados utilizados neste projeto foram obtidos por meio da plataforma Kaggle (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), que disponibiliza bases públicas para análise. 
+Foi selecionado o conjunto de dados “Brazilian E-Commerce Public Dataset by Olist”, que contém informações reais e 
+anonimizadas sobre pedidos realizados em um e-commerce brasileiro entre os anos de 2016 e 2018
+
+
+
+	3° Estrutura do projeto.
+
+Cada ponto abaixo , tem uma pasta indereçada para cada ponde de analise.
+
+📊 . Análise de Vendas
+👉 Pergunta:
+•	Como evoluíram os pedidos ao longo do tempo? 
+👉 O que analisar:
+•	Quantidade de pedidos por mês 
+•	Crescimento ou queda 
+________________________________________
+💰 . Receita e Faturamento
+👉 Pergunta:
+•	Qual o faturamento total e médio por pedido? 
+👉 O que analisar:
+•	Soma dos valores 
+•	Ticket médio 
+________________________________________
+📦 . Produtos e Categorias
+👉 Pergunta:
+•	Quais produtos ou categorias vendem mais? 
+👉 O que analisar:
+•	Quantidade vendida 
+•	Receita por produto 
+________________________________________
+📍 . Localização dos Clientes
+👉 Pergunta:
+•	Quais estados ou cidades compram mais? 
+👉 O que analisar:
+•	Volume de pedidos por estado 
+________________________________________
+🚚 . Logística e Entrega
+👉 Pergunta:
+•	O tempo de entrega está dentro do esperado? 
+👉 O que analisar:
+•	Tempo real vs tempo estimado 
+________________________________________
+⭐ . Satisfação do Cliente
+👉 Pergunta:
+•	O que influencia as avaliações dos clientes? 
+👉 O que analisar:
+•	Nota média (reviews) 
+•	Relação com atraso na entrega 
+________________________________________
+💳 . Forma de Pagamento
+👉 Pergunta:
+•	Qual forma de pagamento é mais utilizada? 
+👉 O que analisar:
+•	Cartão, boleto, etc. 
+
+
+	4° pdf
+
+Foi realizado um pdf explicando (Escola Britânica de Artes Criativas e Tecnologia-PROJETO FINAL) o que foi encontrado.
+
+
+	5° Data studio  
+Todos os dados analisado para foi formatado no data studio looker 
+(https://datastudio.google.com/u/1/reporting/703a2bb6-aa21-4010-ad07-38d18824a74b/page/p_8s279vt92d/edit) 
